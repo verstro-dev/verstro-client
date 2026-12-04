@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "path": ".",
+      "commit": "7f04f9e6dc52b324e987b6e22ae1486ad17831d8",
+      "tree": "72a565b6816050c191d989e3f9f1424c4b4f1bbd"
+    },
+    {
+      "path": "core/Clash.Meta",
+      "commit": "d6fec1877065f0796ff269927f10e238c515d19d",
+      "tree": "ed57c2fec71b1e38f06ead6fc8100281bdaff41e"
+    },
+    {
+      "path": "plugins/prism_ui",
+      "commit": "cae9a43572bddb9b20b9350ef7fde3f434a758c7",
+      "tree": "86578e2b212bc4f1d35c0d60bca9051f7faf3399"
+    }
+  ]
+}

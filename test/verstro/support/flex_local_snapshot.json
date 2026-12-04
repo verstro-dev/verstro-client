@@ -1,0 +1,71 @@
+{
+  "quote": {
+    "local_only": true,
+    "purchase_enabled": false,
+    "product_id": "local-flex",
+    "product_kind": "flex_traffic",
+    "product_version_id": 1,
+    "plan_release_version": 1,
+    "entitlement_spec_id": 1,
+    "entitlement_spec_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "price_cents": 990,
+    "currency": "USDT",
+    "traffic_quota_bytes": "107374182400",
+    "validity": {
+      "mode": "until_exhausted"
+    },
+    "access_policy": {
+      "tier": "standard",
+      "registered_device_limit": null,
+      "concurrent_session_limit": null,
+      "manual_node_selection": false
+    },
+    "credit_applied_cents": 0,
+    "issued_at": 1790841590,
+    "expires_at": 1790841660,
+    "quote_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "canonical": {
+    "schema_version": 1,
+    "status": "complete",
+    "as_of": "2026-10-01T08:00:00Z",
+    "next_cursor": null,
+    "canonical_records": {
+      "state": "known",
+      "value": [
+        {
+          "ref": "canonical:1",
+          "acceptance_state": "active",
+          "spec": {
+            "state": "known",
+            "value": {
+              "mode": "traffic_only"
+            },
+            "freshness": "recorded",
+            "evidence_as_of": "2026-10-01T08:00:00Z"
+          },
+          "commercial_validity": {
+            "mode": "until_exhausted",
+            "expires_at": null
+          },
+          "balance": {
+            "state": "known",
+            "value": {
+              "base_quota_bytes": "107374182400",
+              "effective_quota_bytes": "107374182400",
+              "consumed_bytes": "10737418240",
+              "overflow_bytes": "0",
+              "reserved_bytes": "10737418240",
+              "available_bytes": "85899345920",
+              "expired_review_count": "1"
+            },
+            "freshness": "recorded",
+            "evidence_as_of": "2026-10-01T08:00:00Z"
+          }
+        }
+      ],
+      "freshness": "recorded",
+      "evidence_as_of": "2026-10-01T08:00:00Z"
+    }
+  }
+}
